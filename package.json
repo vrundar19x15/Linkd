@@ -1,0 +1,11 @@
+{
+  "name": "home",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0",
+    "build-storybook": "build-storybook -o storybook-static"
+  },
+  "devDependencies": {
+    "chromatic": "^13.3.5"
+  }
+}
